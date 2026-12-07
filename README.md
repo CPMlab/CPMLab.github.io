@@ -53,7 +53,7 @@ js/galleries.js     갤러리/홈 Lab life 렌더링
 - 빈진혁 교수 이름은 `<b>Bhin J</b>`로 감싸면 굵게 표시됩니다.
 - 한빛사 논문은 `<span class="badge" lang="ko">한빛사</span>`를 붙입니다.
 - `data-search` 속성에 소문자로 제목, 저자, 저널, 연도를 넣어야 검색됩니다.
-- 홈의 `All 34 publications` 숫자와 publications 페이지 상단 숫자도 함께 고쳐 주세요.
+- 홈의 `All 37 publications` 숫자와 publications 페이지 상단 숫자도 함께 고쳐 주세요.
 
 ### 멤버 추가
 `members.html`에서 `<li class="person">` 블록을 복사합니다. 사진은 `images/people/`에 4:5 비율, 가로 720px 이하 JPG로 넣습니다.
