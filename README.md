@@ -50,7 +50,7 @@ js/galleries.js     갤러리/홈 Lab life 렌더링
 
 ### 논문 추가
 `publications.html`에서 해당 연도 `<ol>` 맨 위에 `<li class="pub">` 블록을 하나 복사해 고칩니다. 그 해 섹션이 없으면 `<section class="pub-year">` 블록을 통째로 복사합니다.
-- 빈진혁 교수 이름은 `<b>Bhin J</b>`로 감싸면 굵게 표시됩니다.
+- 빈진혁 교수와 우리 랩 멤버 이름은 `<b>Lee S</b>`처럼 `<b>`로 감싸면 진하게(라이트 모드에서 검정) 표시됩니다.
 - 한빛사 논문은 `<span class="badge" lang="ko">한빛사</span>`를 붙입니다.
 - `data-search` 속성에 소문자로 제목, 저자, 저널, 연도를 넣어야 검색됩니다.
 - 홈의 `All 37 publications` 숫자와 publications 페이지 상단 숫자도 함께 고쳐 주세요.
