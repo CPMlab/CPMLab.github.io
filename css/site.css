@@ -18,6 +18,8 @@
   --ink-2-dark: #b4bdd1;
   --ink-3-light: #5f6984;
   --ink-3-dark: #8f9ab3;
+  --author-light: #0f1c3a;
+  --author-dark: #d2d8e5; /* bold author names: a step below --ink so they do not glare */
   --line-light: #dde3ec;
   --line-dark: #1f2a44;
   --line-strong-light: #c4cddb;
@@ -46,6 +48,7 @@
   --ink: var(--ink-light);
   --ink-2: var(--ink-2-light);
   --ink-3: var(--ink-3-light);
+  --author: var(--author-light);
   --line: var(--line-light);
   --line-strong: var(--line-strong-light);
   --link: var(--link-light);
@@ -63,6 +66,7 @@
     --ink: var(--ink-dark);
     --ink-2: var(--ink-2-dark);
     --ink-3: var(--ink-3-dark);
+    --author: var(--author-dark);
     --line: var(--line-dark);
     --line-strong: var(--line-strong-dark);
     --link: var(--link-dark);
@@ -81,6 +85,7 @@
     --ink: light-dark(var(--ink-light), var(--ink-dark));
     --ink-2: light-dark(var(--ink-2-light), var(--ink-2-dark));
     --ink-3: light-dark(var(--ink-3-light), var(--ink-3-dark));
+    --author: light-dark(var(--author-light), var(--author-dark));
     --line: light-dark(var(--line-light), var(--line-dark));
     --line-strong: light-dark(var(--line-strong-light), var(--line-strong-dark));
     --link: light-dark(var(--link-light), var(--link-dark));
@@ -998,7 +1003,7 @@ button.news-media:focus-visible { outline: 2px solid var(--focus); outline-offse
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M5 3h8v8M13 3 3 13' fill='none' stroke='black' stroke-width='1.8'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 .pub .authors { margin-top: 0.4rem; font-size: 0.92rem; line-height: 1.55; color: var(--ink-2); }
-.pub .authors b { color: var(--ink); font-weight: 700; }
+.pub .authors b { color: var(--author); font-weight: 700; }
 .pub .venue { margin-top: 0.25rem; font-size: 0.92rem; color: var(--ink-3); }
 .pub .venue i { color: var(--ink); }
 .badge {
