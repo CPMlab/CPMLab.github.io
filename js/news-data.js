@@ -21,6 +21,15 @@ function escapeNewsHtml(s) {
 
 window.NEWS_DATA = [
   {
+    title: '[Congratulation] 제2회 강남세브란스 Research Fair 포스터 경연대회 금상 수상',
+    names: 'Dr. Yeji Kim',
+    text: 'won the Gold Prize in the poster competition at the 2nd Gangnam Severance Research Fair.',
+    date: '2026.12.10',
+    photo: 'images/news/261210-research-fair-gold.jpg',
+    photoFull: 'images/news/261210-research-fair-gold-full.jpg',
+    photoAlt: 'Dr. Yeji Kim on stage holding the Gold Prize board at the 2nd Gangnam Severance Research Fair'
+  },
+  {
     title: '[Congratulation] 마크로젠 젊은생명정보학자상 수상 (BIOINFO/GIW ISCB-Asia 2026)',
     names: 'Prof. Jinhyuk Bhin',
     text: 'received the Macrogen Young Bioinformatician Award at BIOINFO/GIW ISCB-Asia 2026.',
