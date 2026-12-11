@@ -25,8 +25,8 @@ window.NEWS_DATA = [
     names: 'Dr. Yeji Kim',
     text: 'won the Gold Prize in the poster competition at the 2nd Gangnam Severance Research Fair.',
     date: '2026.12.10',
-    photo: 'images/news/261210-research-fair-gold.jpg',
-    photoFull: 'images/news/261210-research-fair-gold-full.jpg',
+    photo: 'images/news/261210-research-fair-award.jpg',
+    photoFull: 'images/news/261210-research-fair-award-full.jpg',
     photoAlt: 'Dr. Yeji Kim on stage holding the Gold Prize board at the 2nd Gangnam Severance Research Fair'
   },
   {
